@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madison Guide — Things to Do, Eat, and See</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Madison Guide</a>
+    <p class="tagline">Discover the best of Madison, Wisconsin</p>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a aria-current="page" href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="food.html">Food &amp; Drink</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Featured">
+      <h1>Plan your perfect day in Madison</h1>
+      <p>Top sights, eats, and events. Curated for visitors and new residents.</p>
+      <a class="btn" href="attractions.html">Explore attractions</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Madison Guide - Daniel Ferro</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

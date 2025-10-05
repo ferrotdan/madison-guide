@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madison Guide — Events</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Madison Guide</a>
+    <p class="tagline">Discover the best of Madison, Wisconsin</p>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="food.html">Food &amp; Drink</a></li>
+        <li><a aria-current="page" href="events.html">Events</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <a href="index.html">Home</a> &gt; Events
+    </nav>
+
+    <h1>Events &amp; Seasonal Highlights</h1>
+    <p>Madison’s calendar is packed—farmers’ markets, concerts, fall corn mazes, and Badger football Saturdays.</p>
+
+    <section class="grid">
+      <article>
+        <h2>Dane County Farmers’ Market</h2>
+        <img src="images/farmers.jpg" alt="Vendors and visitors at Dane County Farmers’ Market on Capitol Square" class="event-img">
+        <p>One of the largest producer-only markets in the country, circling the Capitol Square on Saturday mornings (with a cozy winter market, too). Fresh produce, flowers, and a true taste of Madison’s community spirit.</p>
+        <a class="text-link" href="#">Market schedule</a>
+      </article>
+
+      <article>
+        <h2>The Sylvee</h2>
+        <p>Madison’s modern concert hall bringing national tours and indie favorites—great sound, easy access, and shows most weeks.</p>
+        <a class="text-link" href="#">Upcoming concerts</a>
+      </article>
+
+      <article>
+        <h2>Treinen Farm</h2>
+        <p>Iconic fall destination near Lodi: award-winning corn mazes, pumpkins, and sunset photo ops—perfect for a weekend day trip.</p>
+        <a class="text-link" href="#">Plan your visit</a>
+      </article>
+
+      <article>
+        <h2>Camp Randall Stadium</h2>
+        <p>Home of Wisconsin Badgers football. Game days light up the city—think tailgates, red and white everywhere, and “Jump Around.”</p>
+        <a class="text-link" href="#">Game &amp; ticket info</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Madison Guide - Daniel Ferro</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

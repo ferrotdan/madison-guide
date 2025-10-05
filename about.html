@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madison Guide — About / Contact</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Madison Guide</a>
+    <p class="tagline">Discover the best of Madison, Wisconsin</p>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="food.html">Food &amp; Drink</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a aria-current="page" href="about.html">About / Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <a href="index.html">Home</a> &gt; About / Contact
+    </nav>
+
+    <h1>About Madison Guide</h1>
+    <p>This site is to here to show you some of my favorite food, attractions, and events in Madison Wisconsin.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Created by:</p>
+    <ul>
+      <li><strong>Daniel Ferro</strong></li>
+      <li>Email: <a href="mailto:dferro@Students.Blackhawk.edu">dferro@Students.Blackhawk.edu</a></li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+  <small>&copy; <span id="year"></span> Madison Guide - Daniel Ferro</small>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

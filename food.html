@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madison Guide — Food &amp; Drink</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Madison Guide</a>
+    <p class="tagline">Discover the best of Madison, Wisconsin</p>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a aria-current="page" href="food.html">Food &amp; Drink</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <a href="index.html">Home</a> &gt; Food &amp; Drink
+    </nav>
+
+    <h1>Food &amp; Drink in Madison</h1>
+    <p>From modern bistros to classic supper clubs, here are a few local favorites worth a reservation.</p>
+
+    <section class="grid">
+      <article>
+        <h2>The Botanist Social</h2>
+        <img src="images/food.jpg" alt="Close-up of a table with a burger, fries, and salad at a cozy restaurant" class="food-img">
+        <p>Known for creative cocktails and hearty plates, this State Street spot blends stylish décor with comfort food that hits the spot.</p>
+        <a class="text-link" href="#">View menu</a>
+      </article>
+
+      <article>
+        <h2>Lallande</h2>
+        <p>A small bistro with a big reputation, serving beautifully plated dishes that highlight fresh, seasonal ingredients.</p>
+        <a class="text-link" href="#">Reserve a table</a>
+      </article>
+
+      <article>
+        <h2>The Harvey House</h2>
+        <p>A reimagined supper club near the train depot—expect classic Wisconsin vibes, impeccable service, and a menu that mixes nostalgia with flair.</p>
+        <a class="text-link" href="#">Explore more</a>
+      </article>
+
+      <article>
+        <h2>Kettle Black Kitchen</h2>
+        <p>Warm, welcoming, and perfect for comfort dining—don’t miss the pork shank, a dish that’s quickly become a fan favorite.</p>
+        <a class="text-link" href="#">See details</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Madison Guide - Daniel Ferro</small>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

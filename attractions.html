@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madison Guide — Attractions</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Madison Guide</a>
+    <p class="tagline">Discover the best of Madison, Wisconsin</p>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a aria-current="page" href="attractions.html">Attractions</a></li>
+        <li><a href="food.html">Food &amp; Drink</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="about.html">About / Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <a href="index.html">Home</a> &gt; Attractions
+    </nav>
+
+    <h1>Top Attractions in Madison</h1>
+    <p>From lakefront paths to lush gardens and a beloved free zoo, these picks make an easy first tour of the city.</p>
+
+    <section class="grid">
+    <article>
+        <h2>Stroll Olbrich Botanical Gardens</h2>
+        <img src="images/garden.jpg" alt="Olbrich Botanical Gardens with colorful flowerbeds and a brick pathway" class="attraction-img">
+        <p>Wander themed outdoor gardens and step into the tropical conservatory featuring the Thai Pavilion. A peaceful escape right in Madison.</p>
+        <a class="text-link" href="#">Plan your visit</a>
+      </article>
+      
+      <article>
+        <h2>Bike around the city</h2>
+        <p>Hop on the Capital City Trail or loop Lake Monona for breezy views, parks, and plenty of photo stops. This is my personal favorite!</p>
+        <a class="text-link" href="#">Best bike routes</a>
+      </article>
+
+      <article>
+        <h2>Catch live music</h2>
+        <p>Local bands and touring acts play cozy venues year-round—plus lakeside shows at the Memorial Union Terrace in summer.</p>
+        <a class="text-link" href="#">Where to hear music</a>
+      </article>
+
+
+
+      <article>
+        <h2>Visit Henry Vilas Zoo</h2>
+        <p>A family favorite with animals from around the world—free admission and easy to combine with a lakeside walk.</p>
+        <a class="text-link" href="#">Zoo details</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Madison Guide - Daniel Ferro</small>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
